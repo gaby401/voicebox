@@ -1,9 +1,10 @@
 [package]
 name = "voicebox-core"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 
 [dependencies]
 axum = "0.8"
-tokio = { version = "1", features = ["macros", "rt-multi-thread", "net"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "process", "io-util", "time", "fs", "sync"] }
 serde = { version = "1", features = ["derive"] }
+tempfile = "3"
